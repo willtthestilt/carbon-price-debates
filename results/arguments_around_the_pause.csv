@@ -1,0 +1,5 @@
+party,when,costs_people_more,hurts_farms_or_business,speeches
+Conservative,after the pause,0.653,0.346,1530
+Conservative,before the pause,0.735,0.239,781
+Liberal,after the pause,0.119,0.033,792
+Liberal,before the pause,0.068,0.024,294

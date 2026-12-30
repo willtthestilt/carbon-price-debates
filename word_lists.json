@@ -1,0 +1,112 @@
+{
+ "mention": [
+  "(?:carbon[- ]tax(?:es|ed|ing)?\\b|tax(?:es|ing)? on carbon|tax(?:ing)? carbon\\b)|(?:carbon[- ]pric(?:e|es|ed|ing)\\b|pric(?:e|es|ing) (?:on|of|for) carbon\\b|pric(?:e|ing) carbon\\b|carbon (?:levy|charge)\\b|levy on carbon)|(?:pric(?:e|es|ing) (?:on|of|for) (?:carbon |the |greenhouse gas )?pollution|pollution[- ]pric(?:e|es|ing)\\b|pric(?:e|ing) (?:carbon )?pollution|\\bfuel charge)|(?:(?:carbon|climate|pollution)(?: tax| pricing| action| price)?[- ]rebate|climate (?:action )?incentive)|(?:heating oil)|\\b(?:the|this|that|his|their|its|a) tax\\b|\\btax(?:es)? on (?:everything|gas|fuel|food|heat|farm)|\\brebates?\\b|\\bcarve-?out"
+ ],
+ "reach": 2,
+ "arguments": {
+  "costs_people_more": {
+   "name": "Costs people more",
+   "any": [
+    "(?=.*\\b(?:tax|hike)).*(?:cost[- ]of[- ]living|inflation|poverty|hungry|starv|freezing|more expensive)",
+    "(?:cannot|can[’']t|can no longer|could not|couldn[’']t|not be able to|not|barely|struggl\\w* to) (?:\\w+ )?afford|unafford|less (?:and less )?affordable",
+    "(?=.*\\b(?:tax|axe|scrap|repeal)).*(?:more affordable|bring down the cost)",
+    "costs? (?:\\w+ ){0,3}more\\b(?! than)|pay(?:s|ing)? (?:\\w+ ){0,4}more\\b(?! money)|\\bmore than they (?:get|receive)",
+    "make ends meet|poorer|worse off|food banks?",
+    "net (?:loss|cost)|negative(?:ly)? (?:impact|affect)",
+    "out of (?:the |their |our |your )?(?:\\w+ ){0,2}(?:pockets?|wallets?)",
+    "(?=.*\\b(?:tax|hike)).*(?:punish|punitive|\\bburden\\b|crippl|suffer|hardship|\\bhurt(?:s|ing)?\\b|penaliz|devastat|debilitat|robb)|on the backs? of (?:\\w+ )?(?:Canad|famil|people|hard)",
+    "heat\\w*[^.;]{0,25}\\b(?:eat|eating|groceries|food)\\b|\\b(?:eat|eating|food|groceries)[^.;]{0,25}\\bheat",
+    "(?:¢|cents)[^.;]{0,25}litre|litre of (?:gas|fuel)|\\$[\\d.]+[- ](?:a|per)[- ]litre",
+    "(?:cost|pay|paid)\\w*[^.;]{0,60}\\$[\\d,.]+|\\$[\\d,.]+ (?:more|extra|in carbon tax)",
+    "(?:driv|jack|push)\\w* up (?:the )?(?:\\w+ )?(?:costs?|prices?)|(?:costs?|prices?|bills?) (?:of [^.;]{0,30})?(?:go|goes|going|gone|went) up",
+    "(?=.*\\b(?:tax|hike)).*(?:higher|rising|rais|increas|tripl|quadrupl)\\w*[^.;]{0,25}\\b(?:prices?|costs?|bills?)\\b",
+    "(?:cost|price)s? of (?:everything|gas,|groceries|food)|everything (?:will |would |to )?(?:cost|more)",
+    "tax\\w* (?:\\w+ ){0,3}on (?:\\w+ ){0,3}(?:gas|fuel|food|groceries|everything)|gas, (?:groceries|heat|home heating)|groceries,? (?:and )?(?:home )?heat",
+    "(?:give|need|provide)\\w* (?:\\w+ ){0,3}(?:a break|relief)"
+   ],
+   "not": [
+    "price on (?:carbon )?pollution|pollution pric|pric\\w+ (?:carbon )?pollution|price on carbon|carbon rebate|climate action|heat pump|carbon pric",
+    "0\\.15|negligible|misinformation|disinformation|untrue|myth|no increased cost",
+    "profit|greed|goug|oil companies|corporate",
+    "eight (?:out of|in) (?:10|ten)|80%|wealthy|wealthiest|lowest incomes",
+    "Conservatives? (?:say|said|love|like|want|talk|claim|are trying|have been)"
+   ]
+  },
+  "gives_the_money_back": {
+   "name": "Gives the money back",
+   "any": [
+    "(?:eight|8) (?:out of|in|of) (?:every )?(?:10|ten)",
+    "(?:80%|80 per cent|majority|most)[^.;]{0,60}\\b(?:more|better|back)\\b",
+    "more (?:money )?back|more money (?:back )?in(?:to)?\\b|money (?:back )?in(?:to)? (?:the |their |your |our )?(?:\\w+ )?pockets?|back (?:in|into) (?:the |their |your |our )?(?:pockets?|hands|bank)|dollars back",
+    "better off",
+    "(?:get|gets|getting|receiv\\w+)[^.;]{0,40}\\bmore\\b[^.;]{0,40}than",
+    "(?:return|rebat|giv)\\w*[^.;]{0,40}\\b(?:back|directly) to|return\\w* the rebate",
+    "family of four|famil\\w+[^.;]{0,40}(?:will|would|can) (?:receive|get) ",
+    "carbon rebate|climate action (?:incentive|rebate)|(?:pollution pricing|carbon price) rebate|rebate program|rebates on the price on pollution"
+   ],
+   "not": [
+    "scam|so-called|falsely|fallacy|brags?\\b|worse off|60%|less than|pay(?:s|ing)? more|paying far more|(?:do|does|are|is) not (?:get|receiv|better|true)|never|\\bGST\\b|revenue[- ]neutral|zero|talking points|carbon tax costs"
+   ]
+  },
+  "helps_the_climate": {
+   "name": "Helps the climate",
+   "any": [
+    "(?:reduc|lower|cut|decreas|bring|curb)\\w*[^.;]{0,50}(?:emission|pollution|footprint|GHG|greenhouse gas)",
+    "emissions?[^.;]{0,30}(?:\\bdown\\b|dropp|lower|declin|fall|reduction)",
+    "(?:fight|tackl|address|combat|leadership)\\w*[^.;]{0,25}climate|climate action(?! (?:incentive|rebate))",
+    "(?=.*(?:price on (?:carbon )?pollution|pollution pric|pric\\w+ (?:carbon )?pollution|price on carbon|carbon pric)).*(?:climate|environment|emission|net[- ]zero|Paris|low-carbon|cleaner|behaviou?r|decisions|choices|works?\\b|working)",
+    "(?=.*(?:pric|tax)).*(?:chang|incentiv)\\w*[^.;]{0,40}(?:behaviou?rs?|habits)",
+    "free to pollute|making polluters pay"
+   ],
+   "not": [
+    "\\bnot\\b(?! only)|n[’']t|never|without|\\bfail|nothing|scam|tax plan|instead of|rather than|\\bmiss\\w*|no plan|no results|carbon tax (?:is|does|has)|heat pump|heating oil|denial|\\btax(?:es|ing)\\b"
+   ]
+  },
+  "does_not_help_the_climate": {
+   "name": "Does not help the climate",
+   "any": [
+    "\\ba tax plan|tax plan,? (?:and )?not|not an? (?:\\w+ )?(?:environment|climate)\\w* (?:plan|policy|measure)",
+    "(?:not|never|n[’']t|yet to|single|any of its|nowhere)[^.;]{0,40}targets?|(?:miss|fail)\\w*[^.;]{0,40}targets?",
+    "(?:\\bnot\\b|never|n[’']t|nothing|little|without|zero|no results?|no proof)[^.;]{0,45}(?:reduc|lower|cut|stop|fight|improv|clean)\\w*[^.;]{0,30}(?:emission|environment|climate|carbon in|\\bfires?)",
+    "emissions?[^.;]{0,30}(?:gone up|go up|going up|\\bup\\b|went up|increased|risen|rising)",
+    "(?:does|do|done|did|achiev\\w*) (?:absolutely )?nothing(?! for)|nothing to do with (?:the )?(?:climate|environment)",
+    "(?:is|has|does|did|are) ?(?:not|n[’']t) work",
+    "\\b(?:58th|62nd|57th)\\b",
+    "ineffective|desired effect|falling further behind"
+   ],
+   "not": [
+    "Conservatives? (?:have|has|had|do|did|does|would|want)|Harper|heating oil|heat pump"
+   ]
+  },
+  "hurts_farms_or_business": {
+   "name": "Hurts farms or business",
+   "any": [
+    "farm\\w*[^.;]{0,90}(?:tax|cost|pay|paid|exempt|carve|relief|bill|competitiv|struggl|pocket|afford|hurt|penal)|(?:tax|cost|exempt|carve|relief|bill|struggl|afford|hurt|punish|penal)\\w*[^.;]{0,90}\\bfarm",
+    "trucker|trucking|greenhouses\\b",
+    "(?:producers?|ranchers?|agricultur\\w*)[^.;]{0,60}(?:tax|cost|pay|exempt|competitiv)|dry\\w*[^.;]{0,20}(?:grain|crops)|grain[- ]dry",
+    "(?=.*\\b(?:tax|hike)).*(?:business|compan|industr|manufactur|builder)\\w*[^.;]{0,70}(?:tax|cost|clos|bankrupt|struggl|competitiv|undermin|leav|flee)|(?:tax|cost)\\w*[^.;]{0,60}(?:business|manufactur|builder)",
+    "job[- ]killing|kill\\w* (?:\\w+ ){0,2}jobs|jobs?[^.;]{0,20}(?:lost|losses|flee|gone)",
+    "(?:cost|crippl|hurt|damag|hole|kill|hit)\\w*[^.;]{0,25}\\beconomy|econom\\w*[- ](?:killing|damage)",
+    "(?:undermin|crippl|kill|destroy|devastat|opponent)\\w*[^.;]{0,40}(?:sector|industry|resources)"
+   ],
+   "not": [
+    "price on (?:carbon )?pollution|pollution pric|pric\\w+ (?:carbon )?pollution|price on carbon|carbon rebate|climate action|(?:is|are|already) exempt|heat pump|climate change|excess profit|profiteer|oil and gas compan|industrial carbon"
+   ]
+  },
+  "unfair_between_regions": {
+   "name": "Unfair between regions",
+   "any": [
+    "(?:paus|exempt|carve-?out|holiday|relief|\\bbreak\\b)\\w*[^.;]{0,100}(?:\\b3%|97%|Atlantic|some (?:Canadians|people|places|regions)|only (?:Atlantic|some|for|in|to)|other (?:Canad|province|region)|rest of|all Canadians|everyone|same)|(?:\\b3%|97%|Atlantic|some (?:Canadians|people)|rest of|all Canadians|same)[^.;]{0,90}(?:paus|exempt|carve-?out|holiday|\\bbreak\\b)",
+    "(?:two|second)[- ]class|classes of Canadians",
+    "elect more Liberals|vote[ds]? for (?:the )?Liberal|plummeting",
+    "divid\\w*[^.;]{0,20}(?:Canadians|regions?)",
+    "(?:\\brural|\\bremote|northern (?:communit|Canad|riding|Quebec|Ontario))[^.;]{0,90}(?:tax|cost|expens|hard|disproportion|hurt|option|necessity|penal|losing|transit|drive|jack|groceries)|(?:tax|cost|expens|hard|disproportion|hurt|losing)\\w*[^.;]{0,70}(?:\\brural|\\bremote)",
+    "no (?:public )?transit|access to (?:metros|public transit|transit)|drive (?:everywhere|out of necessity|long distances)|have to drive",
+    "rest of (?:Canada|the country)[^.;]{0,40}(?:pay|continue|left|nothing)"
+   ],
+   "not": [
+    "rural top-?up|rural rebate|rural (?:supplement|and small)|price on (?:carbon )?pollution|pollution pric|pric\\w+ (?:carbon )?pollution|price on carbon|carbon rebate|heat pump|heating oil across|not regional|incorrect"
+   ]
+  }
+ }
+}

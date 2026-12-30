@@ -1,0 +1,7 @@
+argument,speeches,made_it,found,both,precision,recall,used
+costs_people_more,200,89,92,77,0.842,0.867,True
+gives_the_money_back,200,34,37,25,0.643,0.735,False
+helps_the_climate,200,27,34,20,0.566,0.735,False
+does_not_help_the_climate,200,22,18,15,0.842,0.67,False
+hurts_farms_or_business,200,37,36,31,0.875,0.867,True
+unfair_between_regions,200,15,15,8,0.423,0.423,False

@@ -1,0 +1,13 @@
+party,argument,speeches,share,low,high
+Conservative,costs_people_more,227,0.698,0.634,0.762
+Conservative,does_not_help_the_climate,227,0.147,0.106,0.194
+Conservative,gives_the_money_back,227,0.0,0.0,0.013
+Conservative,helps_the_climate,227,0.0,0.0,0.013
+Conservative,hurts_farms_or_business,227,0.295,0.233,0.36
+Conservative,unfair_between_regions,227,0.103,0.067,0.145
+Liberal,costs_people_more,145,0.0,0.0,0.021
+Liberal,does_not_help_the_climate,145,0.006,0.0,0.018
+Liberal,gives_the_money_back,145,0.476,0.393,0.556
+Liberal,helps_the_climate,145,0.44,0.358,0.522
+Liberal,hurts_farms_or_business,145,0.006,0.0,0.018
+Liberal,unfair_between_regions,145,0.0,0.0,0.021

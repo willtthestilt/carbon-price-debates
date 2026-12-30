@@ -1,0 +1,5 @@
+party,period,atlantic,rest,gap,low,high,atlantic_mps,rest_mps,atlantic_speeches,rest_speeches
+Conservative,six months before the pause,0.3,0.13,0.17,0.073,0.262,8,110,270,5308
+Conservative,six months after the pause,0.269,0.273,-0.003,-0.098,0.096,8,109,260,5339
+Liberal,six months before the pause,0.036,0.045,-0.009,-0.039,0.017,23,132,608,6032
+Liberal,six months after the pause,0.116,0.119,-0.004,-0.072,0.089,24,128,631,6009
